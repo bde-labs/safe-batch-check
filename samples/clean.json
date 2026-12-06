@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "chainId": "1",
+  "createdAt": 1700000000000,
+  "meta": {
+    "name": "made-up demo batch",
+    "description": "",
+    "txBuilderVersion": "1.18.0",
+    "createdFromSafeAddress": "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
+    "createdFromOwnerAddress": "",
+    "checksum": "0xeec49a5bc3aaebf9b855ffc6db93dbfc46fc7dd6ffcc1d71224d0fd9234d3a8c"
+  },
+  "transactions": [
+    {
+      "to": "0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359",
+      "value": "1000",
+      "data": null,
+      "contractMethod": null,
+      "contractInputsValues": null
+    },
+    {
+      "to": "0xdbF03B407c01E7cD3CBea99509d93f8DDDC8C6FB",
+      "value": "0",
+      "data": "0xa9059cbb000000000000000000000000d1220a0cf47c7b9be7a2e6ba89f429762e7b9adb0000000000000000000000000000000000000000000000000000000000000005",
+      "contractMethod": {
+        "name": "transfer",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "to",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "amount",
+            "type": "uint256",
+            "internalType": "uint256"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "to": "0xD1220A0cf47c7B9Be7A2E6BA89F429762e7b9aDb",
+        "amount": "5"
+      }
+    },
+    {
+      "to": "0xD1220A0cf47c7B9Be7A2E6BA89F429762e7b9aDb",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "name": "pause",
+        "inputs": [],
+        "payable": false
+      },
+      "contractInputsValues": {}
+    }
+  ]
+}
